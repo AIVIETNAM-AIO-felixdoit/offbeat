@@ -11,10 +11,12 @@
 [![Live demo](https://img.shields.io/badge/demo-offbeat--dbs.vercel.app-1b5fd0)](https://offbeat-dbs.vercel.app)
 [![TypeScript](https://img.shields.io/badge/TypeScript-7-3178c6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
 [![Three.js](https://img.shields.io/badge/Three.js-0.188-000000?logo=threedotjs)](https://threejs.org)
-[![NeuroQuest 2026](https://img.shields.io/badge/NeuroQuest-2026-b81b78)](https://devpost.com)
+[![NeuroQuest 2026](https://img.shields.io/badge/NeuroQuest-2026-b81b78)](https://devpost.com/software/offbeat-cqblx5)
 [![License: MIT](https://img.shields.io/badge/license-MIT-08756f)](LICENSE)
 
 - **[Live demo](https://offbeat-dbs.vercel.app)**: runs in the browser, no account, no install
+- **[Demo video](https://youtu.be/jFrjJwXfuUQ)**: 2 minutes 13 seconds
+- **[Devpost page](https://devpost.com/software/offbeat-cqblx5)**
 - Built from scratch for **NeuroQuest 2026** (Devpost, deadline December 30, 2026)
 - Areas: computational neuroscience, neurological disorders
 
