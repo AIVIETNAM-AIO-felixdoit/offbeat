@@ -1,0 +1,13 @@
+node_modules
+dist
+.vercel
+.env*
+HACKATHON.md
+SUBMISSION.md
+shots
+video
+*.log
+
+.vercel
+.env*
+submission

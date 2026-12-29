@@ -1,0 +1,48 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/bricolage-grotesque';
+@import '@fontsource-variable/instrument-sans';
+
+@theme {
+  --font-display: 'Bricolage Grotesque Variable', sans-serif;
+  --font-sans: 'Instrument Sans Variable', sans-serif;
+  --color-glass: #e6eaf6;
+  --color-slide: #f7f8fd;
+  --color-ink: #1c1440;
+  --color-haze: #5a5480;
+  --color-line: #c3c8e2;
+  --color-thal: #1b5fd0;
+  --color-stn: #b81b78;
+  --color-gpe: #6a3fc8;
+  --color-gpi: #08756f;
+  --color-spark: #f0a202;
+  --color-lost: #c93612;
+}
+
+@layer base {
+  html { background: var(--color-glass); color: var(--color-ink); font-family: var(--font-sans); }
+  body { margin: 0; min-height: 100vh; }
+  h1, h2, h3 { font-family: var(--font-display); text-wrap: balance; letter-spacing: -0.02em; line-height: 1.08; }
+  p { text-wrap: pretty; }
+  button, [type='range'] { cursor: pointer; }
+  :focus-visible { outline: 3px solid var(--color-thal); outline-offset: 3px; border-radius: 4px; }
+  a { color: var(--color-thal); text-decoration: underline; text-underline-offset: 3px; }
+}
+
+@layer components {
+  .range { appearance: none; width: 100%; height: 28px; background: transparent; }
+  .range::-webkit-slider-runnable-track { height: 8px; border-radius: 4px; background: var(--track, var(--color-line)); }
+  .range::-moz-range-track { height: 8px; border-radius: 4px; background: var(--track, var(--color-line)); }
+  .range::-webkit-slider-thumb { appearance: none; width: 16px; height: 28px; margin-top: -10px; border-radius: 5px; background: var(--color-ink); border: 3px solid var(--color-slide); }
+  .range::-moz-range-thumb { width: 10px; height: 22px; border-radius: 5px; background: var(--color-ink); border: 3px solid var(--color-slide); }
+  .range:disabled { opacity: 0.35; cursor: not-allowed; }
+  .track-state { --track: linear-gradient(90deg, var(--color-thal), var(--color-gpe), var(--color-stn)); }
+  .btn { padding: 0.6rem 1.05rem; border-radius: 8px; font-weight: 600; background: var(--color-ink); color: var(--color-slide); }
+  .btn:hover { background: #33286b; }
+  .btn-quiet { padding: 0.5rem 0.8rem; border-radius: 8px; font-weight: 600; border: 1.5px solid var(--color-line); background: transparent; }
+  .btn-quiet:hover { border-color: var(--color-ink); }
+  .prose-w { max-width: 66ch; line-height: 1.6; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}

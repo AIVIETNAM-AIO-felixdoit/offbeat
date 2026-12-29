@@ -1,0 +1,8 @@
+node_modules
+dist
+video
+shots
+HACKATHON.md
+SUBMISSION.md
+.env*
+submission
