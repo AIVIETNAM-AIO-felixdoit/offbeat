@@ -22,7 +22,7 @@ export function Evidence() {
         <p className="prose-w mt-3 text-[17px] text-haze">
           {adaptive.n} simulated networks went through an 8-second episode in which the parkinsonian state rises and fades. Each network faced the same episode four times. The controller was tuned on three other networks and then frozen.
         </p>
-        <div className="mt-6 relative overflow-x-auto">
+        <div tabIndex={0} role="group" aria-label="Results by stimulation type" className="mt-6 relative overflow-x-auto">
           <table className="w-full min-w-[640px] text-left tabular-nums">
             <thead><tr className="border-b-2 border-ink"><th className="py-2 pr-4">Stimulation</th><th className="w-[45%]">Errors per 100 signals (95% CI)</th><th>Charge</th></tr></thead>
             <tbody>
@@ -64,7 +64,7 @@ export function Evidence() {
       <section>
         <h2 className="text-3xl font-bold">Below 50 pulses per second, stimulation does almost nothing</h2>
         <p className="prose-w mt-2 text-haze">Fully parkinsonian state, {sw[0].n} networks at each rate. Bars are 95% confidence intervals. The dashed line is the healthy network.</p>
-        <div className="mt-4 overflow-x-auto rounded-2xl bg-slide p-4">
+        <div tabIndex={0} role="group" aria-label="Errors by pulse rate" className="mt-4 overflow-x-auto rounded-2xl bg-slide p-4">
           <svg viewBox={`0 0 ${W} ${H}`} className="w-full min-w-[560px]" role="img" aria-label="Errors stay near 34 per 100 up to 40 pulses per second, fall to 5 at 60 and to about zero from 110">
             {[0, 0.1, 0.2, 0.3, 0.4].map((v) => <g key={v}><line x1={52} x2={W - 20} y1={y(v)} y2={y(v)} stroke="#c3c8e2" /><text x={44} y={y(v) + 5} textAnchor="end" fontSize="14" fill="#5a5480">{v * 100}</text></g>)}
             <line x1={52} x2={W - 20} y1={y(results.healthy.error)} y2={y(results.healthy.error)} stroke="#08756f" strokeWidth="2" strokeDasharray="6 5" />
