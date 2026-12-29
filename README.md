@@ -28,6 +28,10 @@ That idea is hard to get from a textbook diagram, which shows arrows getting thi
 
 The lab opens on a parkinsonian circuit of 160 spiking neurons that is already running. The headline counts errors as they happen.
 
+| Lab | Challenge | Evidence |
+| --- | --- | --- |
+| ![3D circuit with stimulation at 130 per second](docs/lab.png) | ![Player and controller racing on identical networks](docs/challenge.png) | ![Spike patterns in three conditions](docs/evidence.png) |
+
 1. Move the circuit from healthy to parkinsonian and watch red rings appear among the blue dots.
 2. Stimulate at 20 pulses per second. Almost nothing changes.
 3. Raise the rate to 130. The signals come back.

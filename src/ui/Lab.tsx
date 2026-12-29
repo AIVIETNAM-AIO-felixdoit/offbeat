@@ -123,7 +123,7 @@ export function Lab({ tourKey, onTourEnd }: { tourKey: number; onTourEnd: () => 
     <div className="mx-auto grid max-w-[1500px] gap-x-6 gap-y-4 px-4 pb-10 sm:px-6 lg:grid-cols-[minmax(0,1fr)_330px]">
       <section className="relative min-w-0" aria-label="Brain circuit">
         <div className="pointer-events-none z-10 min-h-[4.6rem] pt-2 lg:absolute">
-          <h1 className="text-[clamp(1.8rem,3.6vw,3.1rem)] lg:max-w-[9.5ch] font-bold" data-testid="verdict">{describe(error)}</h1>
+          <h1 className="text-[clamp(1.8rem,3.6vw,3.1rem)] lg:max-w-[9.2ch] lg:text-[clamp(2.1rem,2.75vw,2.6rem)] font-bold" data-testid="verdict">{describe(error)}</h1>
         </div>
         <div ref={host} className="relative h-[380px] overflow-hidden sm:h-[500px] lg:h-[620px]" data-testid="stage">
           {LABELS.map((l) => (
